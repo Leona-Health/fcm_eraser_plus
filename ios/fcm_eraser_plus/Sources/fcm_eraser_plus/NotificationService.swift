@@ -1,4 +1,6 @@
 import Foundation
+import UIKit
+import UserNotifications
 
 class NotificationService: NotificationProtocal {
     static let shared = NotificationService()
